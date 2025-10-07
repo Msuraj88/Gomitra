@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Gomitra Design System - Professional dairy delivery service */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 120 60% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 120 60% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 60% 15%;
+    --primary: 100 50% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 100% 70%;
+    --secondary-foreground: 120 60% 15%;
+    --muted: 120 20% 95%;
+    --muted-foreground: 120 10% 45%;
+    --accent: 45 100% 70%;
+    --accent-foreground: 120 60% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 120 20% 90%;
+    --input: 120 20% 90%;
+    --ring: 100 50% 35%;
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 60% 10%;
+    --foreground: 0 0% 98%;
+    --card: 120 50% 15%;
+    --card-foreground: 0 0% 98%;
+    --popover: 120 50% 15%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 100 50% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 100% 70%;
+    --secondary-foreground: 120 60% 15%;
+    --muted: 120 30% 20%;
+    --muted-foreground: 120 10% 65%;
+    --accent: 45 100% 70%;
+    --accent-foreground: 120 60% 15%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 120 30% 25%;
+    --input: 120 30% 25%;
+    --ring: 100 50% 40%;
+    --sidebar-background: 120 60% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 100 50% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 120 30% 20%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 120 30% 25%;
+    --sidebar-ring: 100 50% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
